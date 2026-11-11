@@ -52,7 +52,7 @@ const handleSubmit = async (e) => {
 
     try {
       const response = await fetch(
-        "https://tssplatform.onrender.com/recreateStudentWithMail",
+        "https://backend.teamtechsign.in/recreateStudentWithMail",
         {
           method: "POST",
           headers: {
